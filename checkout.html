@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>HomeAura | Home Decor</title>
+
+    <link rel="stylesheet" href="css/checkout.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+
+    <header>
+
+        <div class="logo">
+
+    <img src="images/logo.jpeg" alt="HomeAura Logo">
+
+    <div class="logo-text">
+        <h1>HomeAura</h1>
+        <p>Make Your Space Beautiful</p>
+    </div>
+
+</div>
+
+        <nav>
+
+            <a href="index.html">Home</a>
+
+            <a href="categories.html">Categories</a>
+
+            <a href="shop.html"> Shop </a>
+
+            <a href="about.html">About</a>
+
+            <a href="contact.html">Contact</a>
+
+        </nav>
+
+
+        <div class="nav-icons">
+
+
+            <!-- Login / Account -->
+            <a href="login.html" title="Login">
+                <i class="fa-regular fa-user"></i>
+            </a>
+
+            <!-- Shopping Cart -->
+            <a href="cart.html" title="Cart">
+    <i class="fa-solid fa-cart-shopping"></i>
+</a>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- ================= CHECKOUT BANNER ================= -->
+
+    <section class="checkout-banner">
+
+        <h1>Checkout</h1>
+
+        <p>Complete your details and place your order.</p>
+
+    </section>
+
+
+
+    <!-- ================= CHECKOUT SECTION ================= -->
+
+    <section class="checkout-section">
+
+        <div class="checkout-container">
+
+
+            <!-- ================= DELIVERY DETAILS ================= -->
+
+            <div class="delivery-details">
+
+                <h2>Delivery Details</h2>
+
+                <form id="checkoutForm">
+
+
+                    <div class="form-group">
+
+                        <label for="fullName">
+                            Full Name
+                        </label>
+
+                        <input type="text"
+                               id="fullName"
+                               placeholder="Enter your full name">
+
+                        <small></small>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="phone">
+                            Mobile Number
+                        </label>
+
+                        <input type="text"
+                               id="phone"
+                               maxlength="10"
+                               placeholder="Enter 10-digit mobile number">
+
+                        <small></small>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email Address
+                        </label>
+
+                        <input type="email"
+                               id="email"
+                               placeholder="Enter your email address">
+
+                        <small></small>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="address">
+                            Address
+                        </label>
+
+                        <textarea id="address"
+                                  placeholder="Enter your complete address"></textarea>
+
+                        <small></small>
+
+                    </div>
+
+
+                    <div class="form-row">
+
+
+                        <div class="form-group">
+
+                            <label for="city">
+                                City
+                            </label>
+
+                            <input type="text"
+                                   id="city"
+                                   placeholder="Enter city">
+
+                            <small></small>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="pincode">
+                                Pincode
+                            </label>
+
+                            <input type="text"
+                                   id="pincode"
+                                   maxlength="6"
+                                   placeholder="Enter pincode">
+
+                            <small></small>
+
+                        </div>
+
+
+                    </div>
+
+
+                    <!-- ================= PAYMENT ================= -->
+
+                    <div class="payment-section">
+
+                        <h2>Payment Method</h2>
+
+
+                        <label class="payment-option">
+
+                            <input type="radio"
+                                   name="payment"
+                                   value="cod">
+
+                            <span>
+                                <i class="fa-solid fa-money-bill-wave"></i>
+                                Cash on Delivery
+                            </span>
+
+                        </label>
+
+
+                        <label class="payment-option">
+
+                            <input type="radio"
+                                   name="payment"
+                                   value="upi">
+
+                            <span>
+                                <i class="fa-solid fa-mobile-screen-button"></i>
+                                UPI
+                            </span>
+
+                        </label>
+
+
+                        <label class="payment-option">
+
+                            <input type="radio"
+                                   name="payment"
+                                   value="card">
+
+                            <span>
+                                <i class="fa-regular fa-credit-card"></i>
+                                Card
+                            </span>
+
+                        </label>
+
+                        <small id="paymentError"></small>
+
+                    </div>
+
+
+                    <button type="submit" class="place-order-btn">
+
+                        Place Order
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+
+                </form>
+
+            </div>
+
+
+
+            <!-- ================= ORDER SUMMARY ================= -->
+
+            <div class="checkout-summary">
+
+                <h2>Order Summary</h2>
+
+                <div id="checkoutItems"></div>
+
+
+                <div class="summary-line"></div>
+
+
+                <div class="summary-row">
+
+                    <span>Subtotal</span>
+
+                    <span id="checkoutSubtotal">
+                        ₹0
+                    </span>
+
+                </div>
+
+
+                <div class="summary-row">
+
+                    <span>Delivery</span>
+
+                    <span>Free</span>
+
+                </div>
+
+
+                <div class="summary-row">
+
+                    <span>Discount</span>
+
+                    <span>₹0</span>
+
+                </div>
+
+
+                <div class="summary-line"></div>
+
+
+                <div class="total-row">
+
+                    <span>Total</span>
+
+                    <span id="checkoutTotal">
+                        ₹0
+                    </span>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <div class="footer-container"> <!-- ABOUT -->
+            <div class="footer-about">
+                <h2>  HomeAura</h2>
+                <p> Bringing warmth, beauty and personality to every corner of your home. </p>
+
+                <!-- PAYMENT METHODS -->
+                <div class="footer-payment">
+                    <h3>Payment Methods</h3>
+                    <div class="payment-icons">
+                        <img src="images/visa.png" alt="Visa">
+                        <img src="images/master-card.png" alt="Mastercard">
+                        <img src="images/upi.png" alt="UPI">
+                        <img src="images/paytm.png" alt="Paytm">
+                    </div>
+                </div>
+            </div> <!-- QUICK LINKS -->
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="categories.html">Categories</a>
+                <a href="about.html">About</a>
+                <a ref="contact.html">Contact</a>
+            </div>
+            <!-- INFORMATION -->
+            <div class="footer-links">
+                <h3>Information</h3> <a href="#">Privacy Policy</a>
+                <a href="#">Terms &amp; Conditions</a>
+                <a href="#">Shipping</a> <a href="#">Returns</a>
+            </div>
+            <!-- CONTACT -->
+            <div class="footer-contact">
+                <h3>Get in Touch</h3>
+                <p>Email: hello@homeaura.com</p>
+                <p>Phone: +91 98765 43210</p>
+                <p>Follow Us</p>
+                <div class="footer-social">
+
+                    <a href="https://www.instagram.com/" target="_blank">
+                        <i class="fa-brands fa-instagram"></i> Instagram
+                    </a>
+
+                    <a href="https://www.facebook.com/" target="_blank">
+                        <i class="fa-brands fa-facebook-f"></i> Facebook
+                    </a>
+
+                    <a href="https://www.pinterest.com/" target="_blank">
+                        <i class="fa-brands fa-pinterest-p"></i> Pinterest
+                    </a>
+
+                </div>
+            </div>
+            <!-- FOOTER BOTTOM -->
+            <div class="footer-bottom">
+                <p>© 2026 HomeAura. All Rights Reserved.</p>
+                <p>Made with ♡ for beautiful homes.</p>
+            </div>
+    </footer>
+    <script src="js/checkout.js"></script>
+</body>
+
+</html>
